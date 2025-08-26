@@ -1,0 +1,1 @@
+This project is a 3D interactive scene built with Three.js, featuring a procedurally generated ground, a skybox, and multiple trees. Users can explore the environment with orbit controls and interact with trees by clicking on them, which highlights the selected tree. The scene includes realistic fog and lighting to enhance visual depth and immersion.
